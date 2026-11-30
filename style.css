@@ -12,24 +12,37 @@ img {
   src: url("SFDistantGalaxy.ttf") format("truetype");
 }
 
-
-/* phone */
-body {
-  background-color: #e4e7ec;
-}
-
-
-
 h1 {
   font-family: "SF Distant Galaxy";
 }
 
 
+body{background:red;}
 
 /* computer */
-@media screen and (min-width: 600px) {
 
 
 
+.yoda{
+  display: flex;
+  justify-content: center;
 }
 
+
+
+h1 {display:flex;justify-content:center;}
+
+ .nav{display:flex;justify-content:space-around;}
+
+ a{color:black;}
+
+/* phone */
+
+@media screen and (max-width: 600px) {
+ 
+  .yoda{flex-direction: column;}
+
+
+
+@media screen and (max-width: 600px) {
+ .nav{flex-direction:column;align-items:center;}
